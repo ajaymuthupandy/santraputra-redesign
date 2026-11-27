@@ -1,16 +1,16 @@
 # Santra Putra — Test Speed, Cost, and Output
 
-**Last verified:** 25 November 2026  
+**Last verified:** 27 November 2026  
 **Project:** Premium single-page redesign of Santra Putra Guesthouse  
-**Local preview:** `http://localhost:3100/`
+**Local preview:** `http://localhost:3101/`
 
 ## Latest test speed
 
 | Check | Measured time | Result |
 |---|---:|---|
-| Production build (`npm run build`) | 3.53 s | PASS — TypeScript, compilation, and static prerendering completed |
-| Full QA gate, 1 page × 3 viewports | 55.85 s | PASS — 79 checks passed, 0 failed |
-| Total latest build + QA time | 59.38 s | PASS |
+| Production build (`npm run build`) | 9.61 s | PASS — TypeScript, compilation, and static prerendering completed |
+| Full QA gate, 1 page × 3 viewports | 58.72 s | PASS — 80 checks passed, 0 failed, 0 review items |
+| Total latest build + QA time | 68.33 s | PASS |
 | Previous WebGL, fallback, reduced-motion, and navigation checks | 8.67 s | PASS — exact 78px desktop and 72px mobile landings; zero runtime errors |
 | Standalone TypeScript check | 2.25 s | PASS |
 | Dependency installation | 84.28 s | Completed; 0 vulnerabilities reported |
@@ -18,7 +18,7 @@
 
 QA viewports: 1440×900, 1280×720, and 390×844. Checks covered section overlap and gaps, horizontal overflow, exact navigation landing, active navigation, sticky-header behavior, footer fit, image quality, broken images, hidden content, font and color rules, and console errors.
 
-**REVIEW:** One mobile padding variation (48px spread) remains reviewed and intentional because media and content sections use different spacing. The latest gradient run completed with 79 PASS and 0 FAIL.
+**REVIEW:** None. The isolated pre-deployment production run completed with 80 PASS, 0 FAIL, and 0 REVIEW items.
 
 ## Latest production redesign — 25 November 2026
 
@@ -48,8 +48,8 @@ QA viewports: 1440×900, 1280×720, and 390×844. Checks covered section overlap
 - Seven connected sections: Hero, About, Five Elements, Stay & Explore, Experience, Location, and Booking/Footer.
 - React Three Fiber photographic depth, GSAP/ScrollTrigger motion, Framer Motion interactions, and Lenis anchor scrolling.
 - Original SP logo, family story, contact details, directions, and locally stored original photography.
-- Twelve retained original assets: **5.38 MB** in `public/`.
-- Production build directory: **68.41 MB** in `.next/`.
+- Eleven retained original assets: **2.4 MB** in `public/` after WebP optimization and unused-asset removal.
+- Production build directory: **57.41 MB** in `.next/` (not committed or uploaded as source).
 - One statically prerendered `/` route.
 - Direct HTTPS reservation endpoints returned HTTP 200; both Google Maps links resolved to the intended locations. No reservation was submitted.
 
@@ -101,3 +101,13 @@ After each change, run `npm run build` and the A-Eweb QA gate. Update this note 
 - Motion uses opacity only, avoiding layout or navigation measurement changes. Reduced-motion mode renders static gradients.
 - Verified all seven section animations, header/footer animations, and reduced-motion behavior with zero runtime errors.
 - Final build **3.53s**; final QA **55.85s**, **79 PASS**, **0 FAIL**, with one reviewed intentional mobile padding variation.
+
+## Deployment — 27 November 2026
+
+- GitHub repository: `https://github.com/ajaymuthupandy/santraputra-redesign` (private, `main` branch).
+- Vercel project: `ajaymuthupandy/santraputra-redesign`, connected to the GitHub repository.
+- Local verification used isolated port **3101** because port 3100 belonged to a different project.
+- Used WebP quality 80 and a maximum 1600px content-image size without changing rendered layout dimensions.
+- Used photography decreased from **4.75 MB JPEG to 2.45 MB WebP**; deployable `public/` is **2.4 MB** including the original logo.
+- Production output is **57.41 MB** locally and remains excluded from Git along with dependencies, QA artifacts, local secrets, agent tooling, and machine-specific MCP settings.
+- Commit author is Ajay Muthupandy using the recognized GitHub noreply identity.
