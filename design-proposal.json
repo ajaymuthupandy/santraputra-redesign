@@ -1,0 +1,18 @@
+{
+  "site": "santraputra",
+  "industry": "guesthouse",
+  "style": {
+    "primary": "#46 Tactile / Textural",
+    "supporting": [],
+    "layout": ["#62 Asymmetric Grid"],
+    "interaction": ["#16 3D / Spatial UI"]
+  },
+  "fonts": ["Baskervville"],
+  "palette": ["#cc4331", "#1c1c1c", "#f4efe5"],
+  "hero": "split cinema: original garden statue photography beside a framed original garden photograph with restrained three-dimensional pointer depth",
+  "sections": ["split cinematic hero", "editorial family story with offset photography", "five-element interactive editorial index", "asymmetric stay gallery", "full-bleed cultural immersion", "map and walking directions split", "compact booking close and footer"],
+  "motifs": ["original SP monogram", "carved stone and original guesthouse photography"],
+  "components": ["HeroDepthPhoto", "ElementsIndex", "StayGallery", "FooterHeight", "SmoothScroll"],
+  "header": "sticky, original monogram and wordmark left, exact-anchor navigation right",
+  "footer": "compact forest footer with real contact details and reservation link"
+}

@@ -1,0 +1,55 @@
+{
+  "site": "santraputra",
+  "originalUrl": "https://www.santraputra.com/",
+  "originalDomain": "santraputra.com",
+  "siteType": "single-page",
+  "industry": "guesthouse",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Baskervville",
+    "allowed": ["Baskervville"],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": ["#cc4331", "#1c1c1c"],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 64,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "rich",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#46 Tactile / Textural",
+    "supporting": [],
+    "layout": ["#62 Asymmetric Grid"],
+    "interaction": ["#16 3D / Spatial UI"]
+  },
+  "notes": [
+    "Original Google Sites content and image assets only.",
+    "Booking links use the original reservation flow at its direct HTTPS Guestpro destination.",
+    "The hero uses an original garden photograph with restrained 3D pointer depth."
+  ]
+}
