@@ -111,3 +111,13 @@ After each change, run `npm run build` and the A-Eweb QA gate. Update this note 
 - Used photography decreased from **4.75 MB JPEG to 2.45 MB WebP**; deployable `public/` is **2.4 MB** including the original logo.
 - Production output is **57.41 MB** locally and remains excluded from Git along with dependencies, QA artifacts, local secrets, agent tooling, and machine-specific MCP settings.
 - Commit author is Ajay Muthupandy using the recognized GitHub noreply identity.
+
+## Verified production deployment — 27 November 2026
+
+- Live production URL: `https://santraputra-redesign.vercel.app/`.
+- Production returned **HTTP 200** and the correct Santra Putra page.
+- Local QA: **80 PASS / 0 FAIL / 0 REVIEW**.
+- Live QA: **80 PASS / 0 FAIL / 0 REVIEW** at the same three viewports.
+- Local and live full-page and bottom-frame screenshots were visually compared; layout, sizing, typography, imagery, booking section, and footer match.
+- GitHub repository confirmed **PRIVATE** at `https://github.com/ajaymuthupandy/santraputra-redesign`.
+- Deployment was produced automatically from the Git-connected `main` branch by Vercel.
